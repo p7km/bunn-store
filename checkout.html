@@ -52,7 +52,7 @@
     <div class="container">
       <nav aria-label="breadcrumb"><ol class="breadcrumb mb-2"><li class="breadcrumb-item"><a href="index.html">الرئيسية</a></li><li class="breadcrumb-item active" aria-current="page">إتمام الطلب</li></ol></nav>
       <h1 class="fw-bold mb-1">إتمام الطلب</h1>
-      <p class="text-body-secondary mb-0">صفحة دفع تجريبية — بدون أي دفع حقيقي</p>
+      <p class="text-body-secondary mb-0">صفحة دفع تجريبية — الدفع ممنوع</p>
     </div>
   </header>
 
@@ -65,7 +65,7 @@
     </div>
     <div class="alert alert-danger d-flex gap-3 align-items-start rounded-4 mb-4" role="alert">
       <i class="bi bi-exclamation-triangle fs-3"></i>
-      <div><b>صفحة دفع تجريبية</b><br><span class="small">هذا الموقع مشروع دراسي وليس متجراً حقيقياً. زر التأكيد لا يدفع ولا يرسل أي طلب، وحقول البطاقة معطّلة. لا تكتب أي بيانات بنكية.</span></div>
+      <div><b>صفحة دفع تجريبية</b><br><span class="small">هذا الموقع مشروع دراسي وليس متجراً حقيقياً. الدفع ممنوع بكل الطرق حتى عند الاستلام، وزر الدفع مقفل ولا يرسل أي طلب. لا تكتب أي بيانات بنكية.</span></div>
     </div>
     <form id="checkoutForm" class="row g-4" novalidate>
       <section class="col-lg-8">
@@ -102,13 +102,13 @@
           <div class="card-body p-4">
             <h2 class="h5 fw-bold mb-4"><i class="bi bi-credit-card ms-2 text-bunn"></i>طريقة الدفع</h2>
             <div class="row g-2">
-              <div class="col-md-4"><label class="pay-option border rounded-4 p-3 d-flex gap-2 align-items-center w-100"><input class="form-check-input mt-0" type="radio" name="pay" value="mada" checked><i class="bi bi-credit-card-2-front fs-4 text-bunn"></i><b>بطاقة مدى</b></label></div>
-              <div class="col-md-4"><label class="pay-option border rounded-4 p-3 d-flex gap-2 align-items-center w-100"><input class="form-check-input mt-0" type="radio" name="pay" value="apple"><i class="bi bi-apple fs-4"></i><b>Apple Pay</b></label></div>
-              <div class="col-md-4"><label class="pay-option border rounded-4 p-3 d-flex gap-2 align-items-center w-100"><input class="form-check-input mt-0" type="radio" name="pay" value="cod"><i class="bi bi-cash-stack fs-4 text-success"></i><b>عند الاستلام</b></label></div>
+              <div class="col-md-4"><label class="pay-option border rounded-4 p-3 d-flex gap-2 align-items-center w-100"><input class="form-check-input mt-0" type="radio" name="pay" value="mada" disabled checked><i class="bi bi-credit-card-2-front fs-4 text-bunn"></i><b>بطاقة مدى</b></label></div>
+              <div class="col-md-4"><label class="pay-option border rounded-4 p-3 d-flex gap-2 align-items-center w-100"><input class="form-check-input mt-0" type="radio" name="pay" value="apple" disabled><i class="bi bi-apple fs-4"></i><b>Apple Pay</b></label></div>
+              <div class="col-md-4"><label class="pay-option border rounded-4 p-3 d-flex gap-2 align-items-center w-100"><input class="form-check-input mt-0" type="radio" name="pay" value="cod" disabled><i class="bi bi-cash-stack fs-4 text-success"></i><b>عند الاستلام</b></label></div>
             </div>
             <!-- حقول البطاقة: تظهر فقط عند اختيار مدى (Collapse) -->
             <div class="collapse show mt-3" id="cardFields">
-              <div class="alert alert-danger small py-2"><i class="bi bi-lock ms-1"></i><b>حقول البطاقة معطّلة:</b> هذا مشروع دراسي، ولا يقبل أي بيانات بطاقة حقيقية.</div>
+              <div class="alert alert-danger small py-2"><i class="bi bi-lock ms-1"></i><b>كل طرق الدفع معطّلة</b> (مدى، Apple Pay، عند الاستلام): هذا مشروع دراسي ولا يقبل أي دفع.</div>
               <div class="row g-3">
                 <div class="col-12"><label class="form-label" for="cNum">رقم البطاقة</label><input class="form-control" id="cNum" disabled inputmode="numeric" placeholder="معطّل — مشروع دراسي" dir="ltr" maxlength="19"><div class="invalid-feedback">رقم البطاقة 16 رقم</div></div>
                 <div class="col-6"><label class="form-label" for="cExp">تاريخ الانتهاء</label><input class="form-control" id="cExp" disabled placeholder="MM/YY" dir="ltr" maxlength="5"><div class="invalid-feedback">صيغة غير صحيحة</div></div>
@@ -130,27 +130,14 @@
               <li class="list-group-item d-flex justify-content-between px-0 bg-transparent"><span>الشحن</span><span id="oShip"></span></li>
               <li class="list-group-item d-flex justify-content-between px-0 bg-transparent fw-bold fs-5"><span>الإجمالي</span><span class="price" id="oTotal"></span></li>
             </ul>
-            <button type="submit" class="btn btn-primary btn-lg rounded-pill w-100" id="placeOrder"><i class="bi bi-check-lg ms-1"></i>تأكيد طلب تجريبي (بدون دفع)</button>
-            <p class="small text-body-secondary text-center mt-2 mb-0"><i class="bi bi-info-circle ms-1"></i>لن يتم خصم أي مبلغ أو شحن أي شيء.</p>
+            <button type="button" class="btn btn-danger btn-lg rounded-pill w-100" id="placeOrder" disabled aria-disabled="true"><i class="bi bi-lock ms-1"></i>ممنوع — الدفع غير متاح</button>
+            <p class="small text-danger text-center mt-2 mb-0"><i class="bi bi-info-circle ms-1"></i>هذا مشروع دراسي: الدفع ممنوع بكل الطرق، حتى الدفع عند الاستلام.</p>
           </div>
         </div>
       </aside>
     </form>
   </main>
 
-  <!-- نافذة نجاح الطلب -->
-  <div class="modal fade" id="successModal" data-bs-backdrop="static" tabindex="-1" aria-labelledby="successTitle" aria-hidden="true">
-    <div class="modal-dialog modal-dialog-centered">
-      <div class="modal-content rounded-4 text-center p-4">
-        <div class="display-1 text-success"><i class="bi bi-check-circle-fill"></i></div>
-        <h2 class="h3 fw-bold mt-2" id="successTitle">تم إنشاء طلب تجريبي</h2>
-        <p class="text-body-secondary">شكراً <span id="sName"></span>، رقم طلبك:</p>
-        <p class="fs-3 fw-bold text-bunn font-display" id="orderNo" dir="ltr"></p>
-        <div class="alert alert-warning small text-start">هذا طلب تجريبي فقط ضمن مشروع دراسي: <b>لم يتم أي دفع</b>، ولن يُشحن أي شيء. (مدة التوصيل المعروضة في المتجر: <span id="sDays"></span>)</div>
-        <a href="index.html" class="btn btn-primary rounded-pill px-4">العودة للرئيسية</a>
-      </div>
-    </div>
-  </div>
   <!-- نافذة الشروط -->
   <div class="modal fade" id="termsModal" tabindex="-1" aria-labelledby="termsTitle" aria-hidden="true">
     <div class="modal-dialog modal-dialog-scrollable modal-dialog-centered">
