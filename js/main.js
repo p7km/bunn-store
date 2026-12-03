@@ -71,26 +71,29 @@ function toast(message, type = "success", icon = "bi-check-circle") {
 /* ---------- بطاقة المنتج (تُستخدم في الرئيسية والمتجر وصفحة المنتج) ---------- */
 function productCard(p) {
   const off = p.old ? Math.round((1 - p.price / p.old) * 100) : 0;
+  const no = "No." + String(p.id).padStart(2, "0");
+  const notes = (p.notes || []).slice(0, 3).map(n => `<span>${n}</span>`).join("");
   return `
   <div class="col">
     <article class="card product-card reveal">
+      <div class="label-top"><span>${p.origin && p.cat === "beans" ? p.origin : CATEGORIES[p.cat].name}</span><span class="mono">${no}</span></div>
       <div class="img-wrap">
         <a href="product.html?id=${p.id}"><img src="${imgPath(p.img)}" class="card-img-top img-fluid" alt="${p.name}" loading="lazy" width="800" height="800"></a>
         <div class="badges">
           ${p.badge ? `<span class="badge bg-gold">${p.badge}</span>` : ""}
-          ${off ? `<span class="badge text-bg-danger">-${off}%</span>` : ""}
+          ${off ? `<span class="badge text-bg-dark">-${off}%</span>` : ""}
         </div>
         <button class="fav-btn ${Fav.has(p.id) ? "on" : ""}" data-id="${p.id}" title="المفضلة" aria-label="إضافة للمفضلة"><i class="bi ${Fav.has(p.id) ? "bi-heart-fill" : "bi-heart"}"></i></button>
-        <button class="btn btn-light btn-sm rounded-pill shadow-sm quick" data-quick="${p.id}"><i class="bi bi-eye"></i><span class="d-none d-md-inline me-1">نظرة سريعة</span></button>
+        <button class="btn btn-light btn-sm quick" data-quick="${p.id}"><i class="bi bi-eye"></i><span class="d-none d-md-inline me-1">نظرة سريعة</span></button>
       </div>
-      <div class="card-body d-flex flex-column">
-        <small class="text-body-secondary">${CATEGORIES[p.cat].name}${p.origin && p.cat === "beans" ? " · " + p.origin : ""}</small>
-        <h3 class="h6 card-title mt-1 mb-2"><a class="text-reset text-decoration-none" href="product.html?id=${p.id}">${p.name}</a></h3>
-        <p class="small text-body-secondary mb-2">${p.weight}${p.cat === "beans" ? " · تحميص " + p.roast : ""}</p>
-        <div class="mt-auto d-flex align-items-center justify-content-between gap-2">
-          <div><span class="price fs-5">${money(p.price)}</span> ${p.old ? `<span class="old-price">${money(p.old)}</span>` : ""}</div>
-          <button class="btn btn-primary btn-sm rounded-pill px-3" data-add="${p.id}"><i class="bi bi-bag-plus"></i><span class="d-none d-sm-inline me-1">أضف</span></button>
-        </div>
+      <div class="card-body d-flex flex-column gap-2">
+        <h3 class="card-title fw-bold mb-0"><a class="text-reset text-decoration-none" href="product.html?id=${p.id}">${p.name}</a></h3>
+        <p class="small text-body-secondary mb-0">${p.weight}${p.cat === "beans" ? " · تحميص " + p.roast : ""}</p>
+        ${notes ? `<div class="notes">${notes}</div>` : ""}
+      </div>
+      <div class="add-bar">
+        <div class="price-box"><span class="price fs-5">${money(p.price)}</span>${p.old ? `<span class="old-price">${money(p.old)}</span>` : ""}</div>
+        <button class="add" data-add="${p.id}" aria-label="أضف ${p.name} للسلة"><i class="bi bi-plus-lg"></i><span class="d-none d-sm-inline">أضف</span></button>
       </div>
     </article>
   </div>`;

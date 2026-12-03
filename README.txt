@@ -1,6 +1,6 @@
 متجر بُنّ للقهوة المختصة
 مشروع مقرر: تقنيات الإنترنت المتقدمة (عملي صباحي منتظم)
-بيانات المتدرب مخفية في النسخة المنشورة.
+المتدرب: مخفي — الرقم الأكاديمي: مخفي — الشعبة: مخفي
 
 طريقة التشغيل:
 افتح الملف index.html في أي متصفح حديث (Chrome / Edge / Firefox / Safari). لا يحتاج إنترنت؛
@@ -21,7 +21,7 @@ student.html    بيانات المتدرب
 هيكل الملفات:
 assets/bootstrap   Bootstrap 5.3 (نسخة RTL) + ملف JavaScript
 assets/icons       Bootstrap Icons
-assets/fonts       خطوط IBM Plex Sans Arabic و Readex Pro
+assets/fonts       خطوط IBM Plex Sans Arabic للنصوص و Reem Kufi للعناوين
 css/style.css      التنسيقات الخاصة (الألوان، الخطوط، الوضع الليلي)
 js/data.js         بيانات المنتجات
 js/main.js         الوظائف المشتركة (السلة، المفضلة، الإشعارات، الوضع الليلي)
