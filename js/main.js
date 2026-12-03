@@ -13,7 +13,7 @@ const imgPath = name => `images/products/${name}.svg`;
 /* ---------- التخزين ---------- */
 const store = {
   get(key, def) { try { return JSON.parse(localStorage.getItem(key)) ?? def; } catch { return def; } },
-  set(key, val) { localStorage.setItem(key, JSON.stringify(val)); }
+  set(key, val) { try { localStorage.setItem(key, JSON.stringify(val)); } catch {} }
 };
 
 /* ---------- السلة ---------- */
@@ -199,3 +199,25 @@ document.addEventListener("DOMContentLoaded", () => {
 });
 
 function observeReveal() { $$(".reveal:not(.visible), [data-count]").forEach(el => window.revealObserver?.observe(el)); }
+
+/* نافذة تنبيه أول زيارة: الموقع مشروع دراسي وليس متجراً حقيقياً */
+document.addEventListener("DOMContentLoaded", () => {
+  if (store.get("bunn_notice_seen", false) || !window.bootstrap) return;
+  document.body.insertAdjacentHTML("beforeend", `
+  <div class="modal fade" id="demoNotice" tabindex="-1" aria-labelledby="demoNoticeTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered"><div class="modal-content rounded-4 text-center p-4">
+      <div class="display-5 text-warning"><i class="bi bi-exclamation-triangle"></i></div>
+      <h2 class="h4 fw-bold mt-2" id="demoNoticeTitle">هذا الموقع غير حقيقي</h2>
+      <p class="text-body-secondary mb-3">«بُنّ» متجر تجريبي صُمم كمشروع دراسي لمقرر تقنيات الإنترنت المتقدمة.</p>
+      <ul class="text-start small d-grid gap-1 mb-4">
+        <li>لا يوجد بيع ولا دفع ولا شحن حقيقي.</li>
+        <li>المنتجات والأسعار والكوبونات أمثلة للعرض.</li>
+        <li>لا تكتب أي بيانات بنكية أو شخصية حقيقية.</li>
+      </ul>
+      <button class="btn btn-primary rounded-pill px-4" data-bs-dismiss="modal">فهمت، أكمل التصفح</button>
+    </div></div>
+  </div>`);
+  const el = $("#demoNotice");
+  el.addEventListener("hidden.bs.modal", () => store.set("bunn_notice_seen", true));
+  bootstrap.Modal.getOrCreateInstance(el).show();
+});

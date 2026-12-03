@@ -28,9 +28,9 @@ document.addEventListener("DOMContentLoaded", () => {
   $("#cExp").addEventListener("input", e => { let v = e.target.value.replace(/\D/g, "").slice(0, 4); if (v.length > 2) v = v.slice(0, 2) + "/" + v.slice(2); e.target.value = v; });
   $("#cCvv").addEventListener("input", e => e.target.value = e.target.value.replace(/\D/g, "").slice(0, 3));
 
-  // تحقق إضافي لحقول البطاقة عند اختيار مدى
+  // حقول البطاقة معطّلة لأن المتجر تجريبي، فلا نطلب تعبئتها
   function checkCard() {
-    const need = payMethod() === "mada";
+    const need = false;
     const rules = [["#cNum", v => v.replace(/\s/g, "").length === 16], ["#cExp", v => /^(0[1-9]|1[0-2])\/\d{2}$/.test(v)], ["#cCvv", v => /^\d{3}$/.test(v)]];
     let ok = true;
     rules.forEach(([sel, test]) => { const el = $(sel); const valid = !need || test(el.value); el.setCustomValidity(valid ? "" : "invalid"); ok = ok && valid; });
@@ -45,14 +45,14 @@ document.addEventListener("DOMContentLoaded", () => {
       toast("تأكد من تعبئة الحقول المطلوبة", "danger", "bi-exclamation-circle");
       return;
     }
-    const btn = $("#placeOrder"); btn.disabled = true; btn.innerHTML = '<span class="spinner-border spinner-border-sm ms-2"></span>جاري تأكيد الطلب…';
+    const btn = $("#placeOrder"); btn.disabled = true; btn.innerHTML = '<span class="spinner-border spinner-border-sm ms-2"></span>جاري إنشاء طلب تجريبي…';
     setTimeout(() => {
-      const order = { no: "BN-" + Date.now().toString().slice(-6), total: summary().total, date: new Date().toISOString() };
+      const order = { demo: true, no: "DEMO-" + Date.now().toString().slice(-6), total: summary().total, date: new Date().toISOString() };
       store.set("bunn_last_order", order); Cart.clear();
       $("#orderNo").textContent = order.no; $("#sName").textContent = $("#fName").value.trim().split(" ")[0];
       $("#sDays").textContent = extra() ? "24 ساعة" : "2-4 أيام عمل";
       bootstrap.Modal.getOrCreateInstance($("#successModal")).show();
-      btn.innerHTML = '<i class="bi bi-check-lg ms-1"></i>تم الطلب';
+      btn.innerHTML = '<i class="bi bi-check-lg ms-1"></i>تم (طلب تجريبي)';
     }, 1200);
   });
   ["#cNum", "#cExp", "#cCvv"].forEach(s => $(s).addEventListener("input", () => form.classList.contains("was-validated") && checkCard()));

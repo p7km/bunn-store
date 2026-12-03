@@ -181,3 +181,7 @@ footer .social a { width: 40px; height: 40px; border-radius: 50%; display: inlin
 @media (prefers-reduced-motion: reduce) { .reveal { opacity: 1; transform: none; } .hero-img { animation: none; } }
 .offcanvas-cart .cart-img { width: 60px; height: 60px; }
 .empty-state i { font-size: 4rem; color: var(--gold); }
+
+/* شريط التنبيه أعلى كل الصفحات */
+.demo-bar{background:#f6c344;color:#3b2412;line-height:1.6;position:relative;z-index:1031}
+[data-bs-theme="dark"] .demo-bar{background:#8a5a12;color:#fff}
