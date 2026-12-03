@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+<defs><radialGradient id="bg" cx="50%" cy="40%" r="75%"><stop offset="0" stop-color="#EEF4F2"/><stop offset="1" stop-color="#D5E3DE"/></radialGradient>
+<filter id="sh" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#3b2414" flood-opacity=".28"/></filter>
+<linearGradient id="gl" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity=".0"/><stop offset=".45" stop-color="#fff" stop-opacity=".28"/><stop offset=".6" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
+<rect width="800" height="800" fill="url(#bg)"/>
+<ellipse cx="400.0" cy="688.0" rx="240.0" ry="28.000000000000004" fill="#3b2414" opacity=".12"/>
+<g filter="url(#sh)"><ellipse cx="400" cy="560" rx="170" ry="34" fill="#E9E2D6"/><rect x="230" y="540" width="340" height="22" rx="11" fill="#F6F1E8"/>
+<path d="M250 250 L550 250 L450 540 L350 540 Z" fill="#F6F1E8"/><path d="M250 250 L550 250 L540 280 L260 280Z" fill="#E4DACB"/>
+<path d="M300 290 L380 530 M350 290 L395 530 M400 290 L400 530 M450 290 L405 530 M500 290 L420 530" stroke="#D9CDBB" stroke-width="5"/>
+<path d="M550 270 Q630 300 600 380 Q585 410 520 400" stroke="#F6F1E8" stroke-width="26" fill="none" stroke-linecap="round"/>
+<path d="M250 250 L330 250 L380 540 L350 540 Z" fill="url(#gl)"/></g></svg>

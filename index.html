@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="متجر بُنّ للقهوة المختصة وأدوات التحضير">
+  <meta name="author" content="متدرب — مشروع دراسي">
+  <title>الرئيسية | متجر بُنّ للقهوة المختصة</title>
+  <link rel="icon" href="images/site/logo.svg" type="image/svg+xml">
+  <!-- Bootstrap 5 (نسخة RTL) كملف خارجي مربوط بكل الصفحات -->
+  <link rel="stylesheet" href="assets/bootstrap/css/bootstrap.rtl.min.css">
+  <link rel="stylesheet" href="assets/icons/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="assets/fonts/fonts.css">
+  <!-- التنسيقات الخاصة بالمتجر -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- تنبيه: متجر تجريبي -->
+  <div class="bg-bunn text-center small py-1 px-2"><i class="bi bi-info-circle ms-1"></i>متجر تجريبي — مشروع دراسي، ولا تتم فيه عمليات بيع حقيقية</div>
+  <!-- ===== شريط التنقل ===== -->
+  <nav class="navbar navbar-expand-lg sticky-top py-2 border-bottom">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2 fw-bold" href="index.html">
+        <img src="images/site/logo.svg" class="brand-logo" alt="شعار بُنّ" width="40" height="40">
+        <span>بُنّ <small class="fw-normal text-body-secondary fs-6 d-none d-sm-inline">للقهوة المختصة</small></span>
+      </a>
+      <div class="d-flex align-items-center gap-1 order-lg-last">
+        <button class="btn btn-link text-body icon-btn theme-toggle" type="button" title="الوضع الليلي" data-bs-toggle="tooltip" aria-label="تبديل الوضع"><i class="bi bi-moon-stars"></i></button>
+        <a href="products.html" class="btn btn-link text-body icon-btn d-none d-sm-inline-grid" title="بحث" data-bs-toggle="tooltip" aria-label="بحث"><i class="bi bi-search"></i></a>
+        <button class="btn btn-primary icon-btn position-relative cart-btn" type="button" data-bs-toggle="offcanvas" data-bs-target="#cartCanvas" aria-label="السلة">
+          <i class="bi bi-bag"></i>
+          <span class="position-absolute top-0 start-0 translate-middle badge rounded-pill bg-gold cart-count d-none">0</span>
+        </button>
+        <button class="navbar-toggler border-0 ms-1" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="القائمة">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+      </div>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link px-lg-3" href="index.html">الرئيسية</a></li>
+          <li class="nav-item"><a class="nav-link px-lg-3" href="products.html">المتجر</a></li>
+          <li class="nav-item"><a class="nav-link px-lg-3" href="about.html">من نحن</a></li>
+          <li class="nav-item"><a class="nav-link px-lg-3" href="contact.html">تواصل معنا</a></li>
+          <li class="nav-item"><a class="nav-link px-lg-3" href="student.html">بيانات المتدرب</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== الواجهة: عارض الشرائح (Carousel) ===== -->
+  <section class="hero">
+    <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="5500">
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="الشريحة 1"></button>
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" aria-label="الشريحة 2"></button>
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2" aria-label="الشريحة 3"></button>
+      </div>
+      <div class="carousel-inner">
+          <div class="carousel-item active">
+            <div class="container h-100">
+              <div class="row align-items-center g-4 py-5 h-100">
+                <div class="col-lg-6 text-center text-lg-end order-2 order-lg-1">
+                  <span class="badge bg-gold rounded-pill px-3 py-2 mb-3">محاصيل جديدة</span>
+                  <h1 class="hero-title fw-bold mb-3">قهوة مختصة <span class="text-bunn">محمّصة أسبوعياً</span></h1>
+                  <p class="lead text-body-secondary mb-4">حبوب مختارة من إثيوبيا واليمن وكولومبيا، تصلك طازجة لباب بيتك.</p>
+                  <div class="d-flex gap-2 justify-content-center justify-content-lg-start">
+                    <a href="products.html" class="btn btn-primary btn-lg rounded-pill px-4">تسوّق القهوة <i class="bi bi-arrow-left me-1"></i></a>
+                    <a href="about.html" class="btn btn-outline-primary btn-lg rounded-pill px-4">قصتنا</a>
+                  </div>
+                </div>
+                <div class="col-lg-6 text-center order-1 order-lg-2">
+                  <img src="images/products/ethiopia.svg" class="img-fluid hero-img rounded-5" alt="" width="800" height="800">
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <div class="container h-100">
+              <div class="row align-items-center g-4 py-5 h-100">
+                <div class="col-lg-6 text-center text-lg-end order-2 order-lg-1">
+                  <span class="badge bg-gold rounded-pill px-3 py-2 mb-3">أدوات التحضير</span>
+                  <h1 class="hero-title fw-bold mb-3">حضّر كوبك <span class="text-bunn">مثل الباريستا</span></h1>
+                  <p class="lead text-body-secondary mb-4">قمع V60، غلاية بعنق إوزة، مطاحن وموازين بدقة عالية.</p>
+                  <div class="d-flex gap-2 justify-content-center justify-content-lg-start">
+                    <a href="products.html?cat=tools" class="btn btn-primary btn-lg rounded-pill px-4">تصفح الأدوات <i class="bi bi-arrow-left me-1"></i></a>
+                    <a href="about.html" class="btn btn-outline-primary btn-lg rounded-pill px-4">قصتنا</a>
+                  </div>
+                </div>
+                <div class="col-lg-6 text-center order-1 order-lg-2">
+                  <img src="images/products/kettle.svg" class="img-fluid hero-img rounded-5" alt="" width="800" height="800">
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <div class="container h-100">
+              <div class="row align-items-center g-4 py-5 h-100">
+                <div class="col-lg-6 text-center text-lg-end order-2 order-lg-1">
+                  <span class="badge bg-gold rounded-pill px-3 py-2 mb-3">عرض الأسبوع</span>
+                  <h1 class="hero-title fw-bold mb-3">خصم <span class="text-bunn">10%</span> على طلبك الأول</h1>
+                  <p class="lead text-body-secondary mb-4">استخدم الكوبون <b>BUNN10</b> في صفحة السلة، والشحن مجاني فوق 200 ر.س.</p>
+                  <div class="d-flex gap-2 justify-content-center justify-content-lg-start">
+                    <a href="cart.html" class="btn btn-primary btn-lg rounded-pill px-4">استخدم الكوبون <i class="bi bi-arrow-left me-1"></i></a>
+                    <a href="about.html" class="btn btn-outline-primary btn-lg rounded-pill px-4">قصتنا</a>
+                  </div>
+                </div>
+                <div class="col-lg-6 text-center order-1 order-lg-2">
+                  <img src="images/products/yemen.svg" class="img-fluid hero-img rounded-5" alt="" width="800" height="800">
+                </div>
+              </div>
+            </div>
+          </div>
+      </div>
+      <button class="carousel-control-prev d-none d-md-flex" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev"><span class="carousel-control-prev-icon" aria-hidden="true"></span><span class="visually-hidden">السابق</span></button>
+      <button class="carousel-control-next d-none d-md-flex" type="button" data-bs-target="#heroCarousel" data-bs-slide="next"><span class="carousel-control-next-icon" aria-hidden="true"></span><span class="visually-hidden">التالي</span></button>
+    </div>
+  </section>
+
+  <main>
+    <!-- ===== المزايا ===== -->
+    <section class="container py-5">
+      <div class="row g-4">
+        <div class="col-6 col-lg-3">
+          <div class="d-flex flex-column flex-md-row align-items-center align-items-md-start gap-3 text-center text-md-end reveal">
+            <div class="feature-icon flex-shrink-0"><i class="bi bi-fire"></i></div>
+            <div><h2 class="h6 fw-bold mb-1">تحميص أسبوعي</h2><p class="small text-body-secondary mb-0">نحمّص كل أسبوع لضمان الطزاجة</p></div>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3">
+          <div class="d-flex flex-column flex-md-row align-items-center align-items-md-start gap-3 text-center text-md-end reveal">
+            <div class="feature-icon flex-shrink-0"><i class="bi bi-truck"></i></div>
+            <div><h2 class="h6 fw-bold mb-1">شحن سريع</h2><p class="small text-body-secondary mb-0">توصيل خلال 1-3 أيام لكل المدن</p></div>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3">
+          <div class="d-flex flex-column flex-md-row align-items-center align-items-md-start gap-3 text-center text-md-end reveal">
+            <div class="feature-icon flex-shrink-0"><i class="bi bi-shield-check"></i></div>
+            <div><h2 class="h6 fw-bold mb-1">دفع آمن</h2><p class="small text-body-secondary mb-0">مدى، Apple Pay، والدفع عند الاستلام</p></div>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3">
+          <div class="d-flex flex-column flex-md-row align-items-center align-items-md-start gap-3 text-center text-md-end reveal">
+            <div class="feature-icon flex-shrink-0"><i class="bi bi-arrow-repeat"></i></div>
+            <div><h2 class="h6 fw-bold mb-1">استبدال سهل</h2><p class="small text-body-secondary mb-0">استبدال مجاني خلال 7 أيام</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== الأقسام ===== -->
+    <section class="container py-4">
+      <div class="text-center mb-4"><h2 class="section-title fw-bold">تسوّق حسب القسم</h2></div>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <a href="products.html?cat=beans" class="card cat-card rounded-4 text-decoration-none h-100 reveal">
+            <img src="images/products/ethiopia.svg" class="card-img-top img-fluid" alt="قهوة مختصة" loading="lazy">
+            <div class="card-body text-center">
+              <h3 class="h5 fw-bold mb-1">قهوة مختصة</h3>
+              <p class="text-body-secondary small mb-0">6 محاصيل من حول العالم</p>
+            </div>
+          </a>
+        </div>
+        <div class="col-md-4">
+          <a href="products.html?cat=tools" class="card cat-card rounded-4 text-decoration-none h-100 reveal">
+            <img src="images/products/v60.svg" class="card-img-top img-fluid" alt="أدوات التحضير" loading="lazy">
+            <div class="card-body text-center">
+              <h3 class="h5 fw-bold mb-1">أدوات التحضير</h3>
+              <p class="text-body-secondary small mb-0">كل ما تحتاجه لكوب مثالي</p>
+            </div>
+          </a>
+        </div>
+        <div class="col-md-4">
+          <a href="products.html?cat=accessories" class="card cat-card rounded-4 text-decoration-none h-100 reveal">
+            <img src="images/products/mug.svg" class="card-img-top img-fluid" alt="إكسسوارات" loading="lazy">
+            <div class="card-body text-center">
+              <h3 class="h5 fw-bold mb-1">إكسسوارات</h3>
+              <p class="text-body-secondary small mb-0">أكواب وأظرف تقطير وهدايا</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== منتجات مختارة (تُعرض بـ JavaScript) ===== -->
+    <section class="container py-5">
+      <div class="d-flex justify-content-between align-items-end mb-4">
+        <h2 class="section-title fw-bold mb-0">منتجات مختارة</h2>
+        <a href="products.html" class="btn btn-outline-primary rounded-pill btn-sm">عرض الكل <i class="bi bi-arrow-left me-1"></i></a>
+      </div>
+      <div class="row row-cols-2 row-cols-md-3 row-cols-lg-4 g-3 g-md-4" id="bestSellers"></div>
+    </section>
+
+    <!-- ===== عرض بعداد تنازلي ===== -->
+    <section class="container py-4">
+      <div class="offer text-white p-4 p-lg-5 reveal">
+        <div class="row align-items-center g-4 position-relative">
+          <div class="col-lg-7 text-center text-lg-end">
+            <span class="badge bg-gold rounded-pill mb-3">عرض محدود</span>
+            <h2 class="display-6 fw-bold">غلاية بعنق إوزة بـ 249 ر.س بدل 289</h2>
+            <p class="opacity-75 mb-4">العرض ينتهي خلال:</p>
+            <div class="countdown d-flex gap-2 justify-content-center justify-content-lg-start mb-4" id="countdown">
+              <div class="box text-center"><div class="num" data-unit="d">0</div><small>يوم</small></div>
+              <div class="box text-center"><div class="num" data-unit="h">0</div><small>ساعة</small></div>
+              <div class="box text-center"><div class="num" data-unit="m">0</div><small>دقيقة</small></div>
+              <div class="box text-center"><div class="num" data-unit="s">0</div><small>ثانية</small></div>
+            </div>
+            <button class="btn btn-gold btn-lg rounded-pill px-4" data-add="8"><i class="bi bi-bag-plus ms-1"></i>أضف للسلة</button>
+          </div>
+          <div class="col-lg-5 text-center"><img src="images/products/kettle.svg" class="img-fluid rounded-circle shadow-lg" style="max-width:340px" alt="غلاية بعنق إوزة" loading="lazy"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== دليل التحضير ===== -->
+    <section class="container py-5">
+      <div class="text-center mb-4"><h2 class="section-title fw-bold">حضّر كوب V60 في 4 خطوات</h2></div>
+      <div class="row g-4">
+        <div class="col-sm-6 col-lg-3">
+          <div class="card h-100 border-0 bg-cream rounded-4 p-4 reveal">
+            <i class="bi bi-1-circle display-6 text-bunn mb-3"></i>
+            <h3 class="h6 fw-bold">سخّن الماء</h3>
+            <p class="small text-body-secondary mb-0">سخّن الماء إلى 92-94 درجة، واغسل ورقة الفلتر بالماء الحار.</p>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-3">
+          <div class="card h-100 border-0 bg-cream rounded-4 p-4 reveal">
+            <i class="bi bi-2-circle display-6 text-bunn mb-3"></i>
+            <h3 class="h6 fw-bold">اطحن القهوة</h3>
+            <p class="small text-body-secondary mb-0">15 جرام قهوة بطحنة متوسطة لكل 250 مل ماء.</p>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-3">
+          <div class="card h-100 border-0 bg-cream rounded-4 p-4 reveal">
+            <i class="bi bi-3-circle display-6 text-bunn mb-3"></i>
+            <h3 class="h6 fw-bold">التشريب</h3>
+            <p class="small text-body-secondary mb-0">اسكب 40 مل ماء وانتظر 30 ثانية حتى تتحرر الغازات.</p>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-3">
+          <div class="card h-100 border-0 bg-cream rounded-4 p-4 reveal">
+            <i class="bi bi-4-circle display-6 text-bunn mb-3"></i>
+            <h3 class="h6 fw-bold">الصب</h3>
+            <p class="small text-body-secondary mb-0">أكمل الصب بحركة دائرية هادئة، والمدة الكلية 2:30 - 3 دقائق.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== التذييل ===== -->
+  <footer class="pt-5 pb-3 mt-5">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <a href="index.html" class="d-flex align-items-center gap-2 mb-3 fs-4 fw-bold font-display"><img src="images/site/logo.svg" width="40" height="40" alt="">بُنّ</a>
+          <p class="small opacity-75">متجر تجريبي للقهوة المختصة من الأحساء، صُمم كمشروع لمقرر تقنيات الإنترنت المتقدمة. المنتجات والأسعار أمثلة للعرض.</p>
+          <div class="social d-flex gap-2">
+            <a href="#" aria-label="إكس"><i class="bi bi-twitter-x"></i></a><a href="#" aria-label="إنستقرام"><i class="bi bi-instagram"></i></a>
+            <a href="#" aria-label="سناب شات"><i class="bi bi-snapchat"></i></a><a href="#" aria-label="واتساب"><i class="bi bi-whatsapp"></i></a>
+          </div>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h3 class="h6 text-gold mb-3">روابط</h3>
+          <ul class="list-unstyled small d-grid gap-2">
+            <li><a href="index.html">الرئيسية</a></li><li><a href="products.html">المتجر</a></li><li><a href="about.html">من نحن</a></li><li><a href="contact.html">تواصل معنا</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h3 class="h6 text-gold mb-3">حسابي</h3>
+          <ul class="list-unstyled small d-grid gap-2">
+            <li><a href="cart.html">سلة المشتريات</a></li><li><a href="checkout.html">إتمام الطلب</a></li><li><a href="contact.html#faq">الأسئلة الشائعة</a></li><li><a href="student.html">بيانات المتدرب</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-4">
+          <h3 class="h6 text-gold mb-3">النشرة البريدية</h3>
+          <p class="small opacity-75">اشترك ليصلك جديد المحاصيل والعروض.</p>
+          <form class="newsletter-form" novalidate>
+            <div class="input-group">
+              <input type="email" class="form-control" placeholder="بريدك الإلكتروني" required aria-label="البريد الإلكتروني">
+              <button class="btn btn-gold" type="submit">اشترك</button>
+              <div class="invalid-feedback">أدخل بريداً إلكترونياً صحيحاً</div>
+            </div>
+          </form>
+        </div>
+      </div>
+      <hr class="border-secondary my-4">
+      <div class="d-flex flex-column flex-md-row justify-content-between gap-2 small opacity-75">
+        <span>© <span class="year">2026</span> متجر بُنّ — مشروع مقرر تقنيات الإنترنت المتقدمة</span>
+        <span><a href="student.html" class="text-gold">بيانات المتدرب</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== السلة الجانبية (Offcanvas) ===== -->
+  <div class="offcanvas offcanvas-start offcanvas-cart" tabindex="-1" id="cartCanvas" aria-labelledby="cartCanvasLabel">
+    <div class="offcanvas-header border-bottom">
+      <h5 class="offcanvas-title" id="cartCanvasLabel"><i class="bi bi-bag ms-2"></i>سلة المشتريات</h5>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="إغلاق"></button>
+    </div>
+    <div class="offcanvas-body" id="miniCart"></div>
+    <div class="p-3 border-top" id="miniFooter">
+      <div class="d-flex justify-content-between fw-bold mb-3"><span>المجموع</span><span id="miniTotal">0</span></div>
+      <div class="d-grid gap-2">
+        <a href="cart.html" class="btn btn-outline-primary rounded-pill">عرض السلة</a>
+        <a href="checkout.html" class="btn btn-primary rounded-pill">إتمام الطلب</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== نافذة النظرة السريعة (Modal) ===== -->
+  <div class="modal fade" id="quickModal" tabindex="-1" aria-labelledby="quickTitle" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content rounded-4 border-0">
+        <div class="modal-header border-0 pb-0">
+          <h2 class="modal-title fs-6 text-body-secondary" id="quickTitle">نظرة سريعة</h2>
+          <button type="button" class="btn-close ms-0 me-auto" data-bs-dismiss="modal" aria-label="إغلاق"></button>
+        </div>
+        <div class="modal-body p-4" id="quickBody"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- الإشعارات وزر الصعود -->
+  <div class="toast-container position-fixed bottom-0 end-0 p-3" id="toastBox"></div>
+  <button id="toTop" class="btn btn-primary icon-btn shadow" aria-label="للأعلى"><i class="bi bi-arrow-up"></i></button>
+
+  <!-- السكربتات: Bootstrap ثم بيانات المتجر ثم الوظائف المشتركة -->
+  <script src="assets/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

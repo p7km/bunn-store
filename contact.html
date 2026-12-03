@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="تواصل مع متجر بُنّ للقهوة المختصة">
+  <meta name="author" content="متدرب — مشروع دراسي">
+  <title>تواصل معنا | متجر بُنّ للقهوة المختصة</title>
+  <link rel="icon" href="images/site/logo.svg" type="image/svg+xml">
+  <!-- Bootstrap 5 (نسخة RTL) كملف خارجي مربوط بكل الصفحات -->
+  <link rel="stylesheet" href="assets/bootstrap/css/bootstrap.rtl.min.css">
+  <link rel="stylesheet" href="assets/icons/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="assets/fonts/fonts.css">
+  <!-- التنسيقات الخاصة بالمتجر -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- تنبيه: متجر تجريبي -->
+  <div class="bg-bunn text-center small py-1 px-2"><i class="bi bi-info-circle ms-1"></i>متجر تجريبي — مشروع دراسي، ولا تتم فيه عمليات بيع حقيقية</div>
+  <!-- ===== شريط التنقل ===== -->
+  <nav class="navbar navbar-expand-lg sticky-top py-2 border-bottom">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2 fw-bold" href="index.html">
+        <img src="images/site/logo.svg" class="brand-logo" alt="شعار بُنّ" width="40" height="40">
+        <span>بُنّ <small class="fw-normal text-body-secondary fs-6 d-none d-sm-inline">للقهوة المختصة</small></span>
+      </a>
+      <div class="d-flex align-items-center gap-1 order-lg-last">
+        <button class="btn btn-link text-body icon-btn theme-toggle" type="button" title="الوضع الليلي" data-bs-toggle="tooltip" aria-label="تبديل الوضع"><i class="bi bi-moon-stars"></i></button>
+        <a href="products.html" class="btn btn-link text-body icon-btn d-none d-sm-inline-grid" title="بحث" data-bs-toggle="tooltip" aria-label="بحث"><i class="bi bi-search"></i></a>
+        <button class="btn btn-primary icon-btn position-relative cart-btn" type="button" data-bs-toggle="offcanvas" data-bs-target="#cartCanvas" aria-label="السلة">
+          <i class="bi bi-bag"></i>
+          <span class="position-absolute top-0 start-0 translate-middle badge rounded-pill bg-gold cart-count d-none">0</span>
+        </button>
+        <button class="navbar-toggler border-0 ms-1" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="القائمة">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+      </div>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link px-lg-3" href="index.html">الرئيسية</a></li>
+          <li class="nav-item"><a class="nav-link px-lg-3" href="products.html">المتجر</a></li>
+          <li class="nav-item"><a class="nav-link px-lg-3" href="about.html">من نحن</a></li>
+          <li class="nav-item"><a class="nav-link px-lg-3" href="contact.html">تواصل معنا</a></li>
+          <li class="nav-item"><a class="nav-link px-lg-3" href="student.html">بيانات المتدرب</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- عنوان الصفحة -->
+  <header class="page-head py-5">
+    <div class="container">
+      <nav aria-label="breadcrumb"><ol class="breadcrumb mb-2"><li class="breadcrumb-item"><a href="index.html">الرئيسية</a></li><li class="breadcrumb-item active" aria-current="page">تواصل معنا</li></ol></nav>
+      <h1 class="fw-bold mb-1">تواصل معنا</h1>
+      <p class="text-body-secondary mb-0">نموذج تواصل تجريبي — من الأحساء</p>
+    </div>
+  </header>
+
+  <main class="container py-5">
+    <div class="row g-4 mb-5">
+        <div class="col-6 col-lg-3"><div class="card h-100 border-0 shadow-sm rounded-4 p-4 text-center info-card reveal"><div class="feature-icon mx-auto mb-3"><i class="bi bi-telephone"></i></div><h2 class="h6 fw-bold">الجوال</h2><div class="small text-body-secondary"><span dir="ltr">05X XXX XXXX</span></div></div></div>
+        <div class="col-6 col-lg-3"><div class="card h-100 border-0 shadow-sm rounded-4 p-4 text-center info-card reveal"><div class="feature-icon mx-auto mb-3"><i class="bi bi-envelope"></i></div><h2 class="h6 fw-bold">البريد</h2><div class="small text-body-secondary"><span dir="ltr">info@example.com</span></div></div></div>
+        <div class="col-6 col-lg-3"><div class="card h-100 border-0 shadow-sm rounded-4 p-4 text-center info-card reveal"><div class="feature-icon mx-auto mb-3"><i class="bi bi-geo-alt"></i></div><h2 class="h6 fw-bold">الموقع</h2><div class="small text-body-secondary">الأحساء، المنطقة الشرقية</div></div></div>
+        <div class="col-6 col-lg-3"><div class="card h-100 border-0 shadow-sm rounded-4 p-4 text-center info-card reveal"><div class="feature-icon mx-auto mb-3"><i class="bi bi-clock"></i></div><h2 class="h6 fw-bold">الرد</h2><div class="small text-body-secondary">خلال 24 ساعة</div></div></div>
+    </div>
+    <div class="row g-4">
+      <section class="col-lg-7">
+        <div class="card border-0 shadow-sm rounded-4">
+          <div class="card-body p-4 p-lg-5">
+            <h2 class="h4 fw-bold mb-4">أرسل لنا رسالة</h2>
+            <form id="contactForm" class="row g-3" novalidate>
+              <div class="col-md-6"><label class="form-label" for="cName">الاسم</label><input class="form-control" id="cName" required minlength="3"><div class="invalid-feedback">اكتب اسمك (3 أحرف على الأقل)</div></div>
+              <div class="col-md-6"><label class="form-label" for="cEmail">البريد الإلكتروني</label><input class="form-control" id="cEmail" type="email" required dir="ltr"><div class="invalid-feedback">أدخل بريداً صحيحاً</div></div>
+              <div class="col-12"><label class="form-label" for="cSubject">الموضوع</label><select class="form-select" id="cSubject" required><option value="">اختر الموضوع</option><option>استفسار عن طلب</option><option>اقتراح منتج</option><option>طلبات الشركات</option><option>أخرى</option></select><div class="invalid-feedback">اختر الموضوع</div></div>
+              <div class="col-12"><label class="form-label d-flex justify-content-between" for="cMsg"><span>الرسالة</span><small class="text-body-secondary"><span id="msgCount">0</span>/500</small></label><textarea class="form-control" id="cMsg" rows="5" maxlength="500" minlength="10" required></textarea><div class="invalid-feedback">اكتب رسالتك (10 أحرف على الأقل)</div></div>
+              <div class="col-12"><button class="btn btn-primary btn-lg rounded-pill px-5" type="submit"><span class="spinner-border spinner-border-sm d-none ms-2" id="sendSpin" aria-hidden="true"></span><i class="bi bi-send ms-1"></i>إرسال</button></div>
+            </form>
+            <div class="alert alert-success mt-4 d-none" id="contactOk" role="alert"><i class="bi bi-check-circle ms-2"></i>تم إرسال رسالتك بنجاح، بنرد عليك قريب.</div>
+          </div>
+        </div>
+      </section>
+      <aside class="col-lg-5">
+        <div class="card border-0 bg-cream rounded-4 mb-4">
+          <div class="card-body p-4">
+            <h2 class="h5 fw-bold mb-3"><i class="bi bi-clock ms-2 text-bunn"></i>أوقات العمل</h2>
+            <table class="table table-sm table-borderless mb-0 bg-transparent">
+              <tbody>
+                <tr><td>الأحد — الخميس</td><td class="text-start">9 ص — 11 م</td></tr>
+                <tr><td>الجمعة</td><td class="text-start">4 م — 12 ص</td></tr>
+                <tr><td>السبت</td><td class="text-start">9 ص — 12 ص</td></tr>
+              </tbody>
+            </table>
+            <span class="badge rounded-pill mt-2" id="openNow"></span>
+          </div>
+        </div>
+        <h2 class="h5 fw-bold mb-3" id="faq"><i class="bi bi-question-circle ms-2 text-bunn"></i>الأسئلة الشائعة</h2>
+        <div class="accordion" id="faqAcc">
+            <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#f0">هل المتجر حقيقي؟</button></h3><div id="f0" class="accordion-collapse collapse show" data-bs-parent="#faqAcc"><div class="accordion-body small">لا، هذا متجر تجريبي لمشروع دراسي، والمنتجات والأسعار أمثلة للعرض فقط.</div></div></div>
+            <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#f1">كم مدة التوصيل؟</button></h3><div id="f1" class="accordion-collapse collapse" data-bs-parent="#faqAcc"><div class="accordion-body small">في المتجر التجريبي: التوصيل العادي 2-4 أيام، والسريع خلال 24 ساعة داخل الأحساء.</div></div></div>
+            <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#f2">هل الشحن مجاني؟</button></h3><div id="f2" class="accordion-collapse collapse" data-bs-parent="#faqAcc"><div class="accordion-body small">نعم، الشحن مجاني لكل الطلبات اللي تتجاوز 200 ر.س.</div></div></div>
+            <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#f3">متى تم تحميص القهوة؟</button></h3><div id="f3" class="accordion-collapse collapse" data-bs-parent="#faqAcc"><div class="accordion-body small">نحمّص أسبوعياً، وتاريخ التحميص مكتوب على كل كيس.</div></div></div>
+            <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#f4">هل تطحنون القهوة؟</button></h3><div id="f4" class="accordion-collapse collapse" data-bs-parent="#faqAcc"><div class="accordion-body small">أكيد، اختر نوع الطحن المناسب من صفحة المنتج قبل الإضافة للسلة.</div></div></div>
+            <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#f5">كيف أستخدم كوبون الخصم؟</button></h3><div id="f5" class="accordion-collapse collapse" data-bs-parent="#faqAcc"><div class="accordion-body small">اكتب الكوبون في خانة «كوبون الخصم» في صفحة السلة واضغط تطبيق.</div></div></div>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <!-- ===== التذييل ===== -->
+  <footer class="pt-5 pb-3 mt-5">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <a href="index.html" class="d-flex align-items-center gap-2 mb-3 fs-4 fw-bold font-display"><img src="images/site/logo.svg" width="40" height="40" alt="">بُنّ</a>
+          <p class="small opacity-75">متجر تجريبي للقهوة المختصة من الأحساء، صُمم كمشروع لمقرر تقنيات الإنترنت المتقدمة. المنتجات والأسعار أمثلة للعرض.</p>
+          <div class="social d-flex gap-2">
+            <a href="#" aria-label="إكس"><i class="bi bi-twitter-x"></i></a><a href="#" aria-label="إنستقرام"><i class="bi bi-instagram"></i></a>
+            <a href="#" aria-label="سناب شات"><i class="bi bi-snapchat"></i></a><a href="#" aria-label="واتساب"><i class="bi bi-whatsapp"></i></a>
+          </div>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h3 class="h6 text-gold mb-3">روابط</h3>
+          <ul class="list-unstyled small d-grid gap-2">
+            <li><a href="index.html">الرئيسية</a></li><li><a href="products.html">المتجر</a></li><li><a href="about.html">من نحن</a></li><li><a href="contact.html">تواصل معنا</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h3 class="h6 text-gold mb-3">حسابي</h3>
+          <ul class="list-unstyled small d-grid gap-2">
+            <li><a href="cart.html">سلة المشتريات</a></li><li><a href="checkout.html">إتمام الطلب</a></li><li><a href="contact.html#faq">الأسئلة الشائعة</a></li><li><a href="student.html">بيانات المتدرب</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-4">
+          <h3 class="h6 text-gold mb-3">النشرة البريدية</h3>
+          <p class="small opacity-75">اشترك ليصلك جديد المحاصيل والعروض.</p>
+          <form class="newsletter-form" novalidate>
+            <div class="input-group">
+              <input type="email" class="form-control" placeholder="بريدك الإلكتروني" required aria-label="البريد الإلكتروني">
+              <button class="btn btn-gold" type="submit">اشترك</button>
+              <div class="invalid-feedback">أدخل بريداً إلكترونياً صحيحاً</div>
+            </div>
+          </form>
+        </div>
+      </div>
+      <hr class="border-secondary my-4">
+      <div class="d-flex flex-column flex-md-row justify-content-between gap-2 small opacity-75">
+        <span>© <span class="year">2026</span> متجر بُنّ — مشروع مقرر تقنيات الإنترنت المتقدمة</span>
+        <span><a href="student.html" class="text-gold">بيانات المتدرب</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== السلة الجانبية (Offcanvas) ===== -->
+  <div class="offcanvas offcanvas-start offcanvas-cart" tabindex="-1" id="cartCanvas" aria-labelledby="cartCanvasLabel">
+    <div class="offcanvas-header border-bottom">
+      <h5 class="offcanvas-title" id="cartCanvasLabel"><i class="bi bi-bag ms-2"></i>سلة المشتريات</h5>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="إغلاق"></button>
+    </div>
+    <div class="offcanvas-body" id="miniCart"></div>
+    <div class="p-3 border-top" id="miniFooter">
+      <div class="d-flex justify-content-between fw-bold mb-3"><span>المجموع</span><span id="miniTotal">0</span></div>
+      <div class="d-grid gap-2">
+        <a href="cart.html" class="btn btn-outline-primary rounded-pill">عرض السلة</a>
+        <a href="checkout.html" class="btn btn-primary rounded-pill">إتمام الطلب</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== نافذة النظرة السريعة (Modal) ===== -->
+  <div class="modal fade" id="quickModal" tabindex="-1" aria-labelledby="quickTitle" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content rounded-4 border-0">
+        <div class="modal-header border-0 pb-0">
+          <h2 class="modal-title fs-6 text-body-secondary" id="quickTitle">نظرة سريعة</h2>
+          <button type="button" class="btn-close ms-0 me-auto" data-bs-dismiss="modal" aria-label="إغلاق"></button>
+        </div>
+        <div class="modal-body p-4" id="quickBody"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- الإشعارات وزر الصعود -->
+  <div class="toast-container position-fixed bottom-0 end-0 p-3" id="toastBox"></div>
+  <button id="toTop" class="btn btn-primary icon-btn shadow" aria-label="للأعلى"><i class="bi bi-arrow-up"></i></button>
+
+  <!-- السكربتات: Bootstrap ثم بيانات المتجر ثم الوظائف المشتركة -->
+  <script src="assets/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>
